@@ -1,6 +1,6 @@
 # 🇰🇪 kenya-info2
 
-**kenya-info2** is a lightweight JavaScript wrapper for the [Kenya Info API](https://kenya-info-api.onrender.com/api/v1), providing easy access to data about **counties**, **constituencies**, and **wards** in Kenya.  
+**kenya-info2** is a lightweight JavaScript wrapper for the [Kenya Info API](https://github.com/Ismael-Njihia/Kenya-info-api), providing easy access to data about **counties**, **constituencies**, and **wards** in Kenya.  
 It simplifies fetching regional data for applications, research, and location-based services.
 
 ---
@@ -144,6 +144,7 @@ Software Developer & Designer
 MIT License © 2025 Ismael Njihia
 
 Made with ❤️ for Kenya — Open for Everyone to Learn, Build, and Contribute.
+
 
 
 
